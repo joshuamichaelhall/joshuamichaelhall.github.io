@@ -5,13 +5,14 @@ date: 2026-01-29
 categories: aws cloud-security learning
 tags: aws serverless cloud-architecture ai-assisted-learning nist-800-53
 description: "An honest account of using AI as a learning tool to build a production AWS architecture, from zero cloud knowledge to a live serverless site."
+image: /assets/images/article_cloud_project.png
 ---
 
 ![Cloud Resume Challenge Architecture](/assets/images/article_cloud_project.png)
 
 Six months ago, I knew nothing about AWS. I had built websites, configured cloud sync solutions, and played with virtualization on local machines. But actual cloud architecture - compute services, serverless functions, IAM policies, CDN configurations - was foreign territory.
 
-Today I have a production serverless architecture running at joshuahall.tech, I passed the AWS Solutions Architect Associate exam, and I understand cloud security concepts I could not have defined before starting.
+By the end I had a production serverless architecture running at joshuahall.tech, I passed the AWS Solutions Architect Associate exam, and I understand cloud security concepts I could not have defined before starting.
 
 Here is how I got there, and why I think the process matters more than the result.
 
@@ -121,7 +122,7 @@ This was a learning project, not a production system for a paying client.
 
 ## Why This Matters for My Career
 
-I am a CMMC Registered Practitioner transitioning from MSP operations to compliance assessment work. My background is hands-on security - firewalls, endpoints, incident response. Cloud architecture was a gap.
+I am a systems administrator moving into CMMC compliance work. My background is hands-on security - firewalls, endpoints, incident response. Cloud architecture was a gap.
 
 This project closed that gap. Not completely, but enough to have informed conversations about AWS security, serverless architecture, and cloud compliance. Enough to pass the AWS Solutions Architect Associate exam. Enough to understand what I am looking at when a client shows me their cloud environment.
 
@@ -145,7 +146,7 @@ For the work I am pursuing - compliance assessment, security architecture review
 
 ## Try It Yourself
 
-The site is live at [joshuahall.tech](https://joshuahall.tech).
+*Update (December 2026): The live site has been shut down to save hosting costs. The code and documentation remain archived on GitHub.*
 
 The code is public at [github.com/joshuamichaelhall/federal-cloud-resume](https://github.com/joshuamichaelhall/federal-cloud-resume).
 
@@ -153,6 +154,4 @@ If you are learning cloud architecture, consider the dialogue-driven approach. D
 
 ---
 
-*Joshua Hall is a CMMC Registered Practitioner with 4+ years building security programs for regulated industries. Zero ransomware losses across 100+ managed endpoints. He is currently seeking federal cybersecurity roles.*
-
-*Connect on [LinkedIn](https://linkedin.com/in/joshuamichaelhall).*
+*Joshua Hall is a systems administrator and CMMC Certified Professional (CCP) in Huntsville, AL.*

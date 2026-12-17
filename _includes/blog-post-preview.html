@@ -1,22 +1,8 @@
-<!-- Updated blog-post-preview.html with project card styling and images -->
-
 <div class="project-card">
   <div class="project-content">
     <div class="project-image">
       {% if post.image %}
         <img src="{{ post.image }}" alt="{{ post.title }}" loading="lazy">
-      {% else %}
-        {% comment %} Fallback image based on post content {% endcomment %}
-        {% assign post_title_lower = post.title | downcase %}
-        {% if post_title_lower contains 'infrastructure as code' or post_title_lower contains 'terraform' %}
-          <img src="/assets/images/infrastructure_as_code_article_icon.png" alt="{{ post.title }}" loading="lazy">
-        {% elsif post_title_lower contains 'aws' or post_title_lower contains 'secure' %}
-          <img src="/assets/images/set_secure_aws_article_icon.png" alt="{{ post.title }}" loading="lazy">
-        {% elsif post_title_lower contains 'career' %}
-          <img src="/assets/images/career_evolution_announcement_article_icon.png" alt="{{ post.title }}" loading="lazy">
-        {% else %}
-          <img src="/assets/images/devops_sre_article_icon.png" alt="{{ post.title }}" loading="lazy">
-        {% endif %}
       {% endif %}
     </div>
     <div class="project-details">

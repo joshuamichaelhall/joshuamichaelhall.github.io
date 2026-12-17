@@ -2,15 +2,12 @@
 title: Joshua Michael Hall
 email: contact@joshuamichaelhall.com
 description: >-
-  IT Security Professional | Security+ (DoD 8570/8140 IAT II) | AWS SAA |
-  CMMC RP/CCP (Exam Passed, Tier 3 Pending) | Clearance-Ready |
-  Seeking Federal Contractor Roles in Huntsville, AL |
-  Zero Ransomware Losses
+  Systems Administrator and CMMC Certified Professional (CCP) in Huntsville, AL.
+  Security+ (DoD 8140 IAT II), AWS SAA. Tier 3 background investigation favorably adjudicated.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://joshuamichaelhall.com"
 github_username: JoshuaMichaelHall
 github_org_username: JoshuaMichaelHall-Tech
-linkedin_username: joshuamichaelhall
 medium_username: joshuamichaelhall
 devto_username: joshuamichaelhall
 
@@ -33,11 +30,6 @@ header_pages:
   - pages/about.md
   - pages/contact.md
 
-# Collections
-collections:
-  projects:
-    output: true
-    permalink: /portfolio/:path/
 
 # Defaults
 defaults:
@@ -47,11 +39,6 @@ defaults:
     values:
       layout: "post"
       permalink: /blog/:year/:month/:day/:title/
-  - scope:
-      path: ""
-      type: "projects"
-    values:
-      layout: "project"
   - scope:
       path: "pages"
       type: "pages"
@@ -71,9 +58,12 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - .github/
+  - README
   - README.md
-  - post_template
-  - resources/archive_feb2026/
+  - CLAUDE.md
+  - maintenance.html
+  # Private planning docs (untracked) - never publish
+  - _private/
 
   # Google Analytics
 google_analytics: G-H2DLTHZZ3C  # Replace with your tracking ID

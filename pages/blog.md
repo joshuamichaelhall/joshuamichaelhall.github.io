@@ -8,7 +8,7 @@ permalink: /blog/
 
 <div class="content-section with-divider">
   <h2>Published Articles</h2>
-  <p class="section-intro-text">Technical articles covering CMMC compliance, AWS security, and lessons from MSP operations.</p>
+  <p class="section-intro-text">Articles on systems administration, CMMC compliance, and cloud security.</p>
 
   <div class="articles-container">
     {% for post in site.posts %}

@@ -52,3 +52,6 @@ desktop.ini
 # Obsidian
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+
+# Private planning docs - never commit or publish
+_private/
